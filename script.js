@@ -1,4 +1,4 @@
-// Typing Animation
+
 
 var typed = new Typed("#element", {
     strings: [
